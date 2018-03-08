@@ -1,4 +1,4 @@
-# HackaPedia
+# WikiHacks 2018
 ## Node.js ressources
 * https://www.npmjs.com/browse/keyword/wikipedia
 ## Codepen.io
