@@ -1,6 +1,8 @@
 # About Wikidata
 * https://m.wikidata.org/wiki/Wikidata:Main_Page
 * http://www.mkbergman.com/sweetpedia/
+## Tool around wikidata
+* graph builder https://angryloki.github.io/wikidata-graph-builder/
 
 # Using the Wikipedia API with javascript 
 * https://codepen.io/alogean/pen/ZJZzqp?editors=0011
